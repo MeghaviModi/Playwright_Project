@@ -1,0 +1,9 @@
+------WebKitFormBoundaryAvA9lC1bhQgXXQyo
+Content-Disposition: form-data; name="anti-csrftoken-a2z"
+
+hIVXq6uTZnCZvO6muWMbMhSdjdOCwWqoDZGh5b+ex4NyAAAAAGo0iOEAAAAB
+------WebKitFormBoundaryAvA9lC1bhQgXXQyo
+Content-Disposition: form-data; name="events"
+
+[{"metricName":"ClientEvent:AuthX:ClaimCollection:Input:Valid:Email"}]
+------WebKitFormBoundaryAvA9lC1bhQgXXQyo--

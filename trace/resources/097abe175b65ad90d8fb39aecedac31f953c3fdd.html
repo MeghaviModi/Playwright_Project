@@ -1,0 +1,138 @@
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+    
+    
+        <style>
+            #cos-banner {
+    background-color: #fff;
+    border: 1px #ddd solid;
+    bottom: 0;
+    left: 0;
+    margin: 0;
+    padding: 60px 15%;
+    position: fixed;
+    right: 0;
+    z-index: 1000;
+    max-height: 100%;
+    overflow-y: auto;
+}
+
+#cos-banner[disclosure-decision="daac"] {
+    padding: 30px 15%;
+}
+
+.sp-cc-buttons {
+    align-items: center;
+    display: flex;
+    flex-shrink: 0;
+}
+
+.sp-cc-buttons-container {
+    position: sticky;
+    bottom: -60px;
+    background: #fff;
+}
+
+@media (max-height: 800px) {
+    #cos-banner {
+        padding: 2% 5%;
+    }
+
+    .sp-cc-text {
+        max-height: 28vh;
+        overflow-y: auto;
+        flex-grow: 1;
+    }
+
+    .sp-cc-buttons-container {
+        padding: 0.25rem 0rem;
+    }
+}
+
+.sp-cc-buttons .a-declarative:nth-child(n+2) {
+    margin-left: .385em;
+}
+
+.sp-cc-text {
+    flex-grow: 1;
+}
+
+.sp-cc-text a {
+    text-decoration: underline;
+}
+        </style>
+    
+
+
+<form method="post" role="dialog" aria-labelledby="sp-cc-header" disclosure-decision="daac" action="/privacyprefs/retail/v3/banner" id="cos-banner"><!-- sp:csrf --><input type="hidden" name="anti-csrftoken-a2z" value="hIvwhKtW9GVQYu9wDbkS1WwQ/7e/McOJjxn/FikUoM85AAAAAGo0iNwyZWViZWUzYy05ZmVkLTRhMGYtYjBkOC0wOWZiZTYwZTYxM2Y=" ><!-- sp:end-csrf -->
+    <input type="hidden" name="timestamp" value="1781827804812"/>
+    <input type="hidden" name="locale" value="en-CA"/>
+    <input type="hidden" name="disclosureDecision" value="daac"/>
+    
+<input type="hidden" name="privacyCustomerId" value="null"/>
+<input type="hidden" name="sessionId" value="135-8246274-0414967"/>
+<input type="hidden" name="userId" value="135-8246274-0414967"/>
+<input type="hidden" name="userType" value="UNAUTHENTICATED"/>
+<input type="hidden" name="clientId" value="ShoppingPortal"/>
+<input type="hidden" name="clientType" value="desktopBanner"/>
+<input type="hidden" name="consentTypes" value="13"/>
+
+    <div class="a-section a-spacing-none sp-cc-text">
+        <h4 id="sp-cc-header" class="a-spacing-small">
+            Interest-Based Ads Notice
+        </h4>
+        
+            
+            
+                
+                    <p>
+                        We show interest-based ads (sometimes referred to as personalized or targeted ads) to display features, products, or services that may be of interest to you. To learn more, or to adjust your preferences, please refer to our <a href="/gp/help/customer/display.html?nodeId=GLVB9XDF9M8MU7UZ&language=en_CA">Interest-Based Ads page</a>.
+                    </p>
+                
+            
+        
+        <div id="sp-cc-error" class="a-box a-alert-inline a-alert-inline-error aok-hidden a-spacing-base" role="alert"><div class="a-box-inner a-alert-container"><i class="a-icon a-icon-alert" aria-hidden="true"></i><div class="a-alert-content">
+            Sorry, there was a problem saving your preferences. Try again.
+        </div></div></div>
+    </div>
+    <div class="a-section sp-cc-buttons-container">
+        <div class="a-section sp-cc-buttons">
+            
+            
+            
+            
+            
+                
+                    
+                
+                
+                
+            
+            
+            
+                
+                <span class="a-declarative" data-action="banner-accept-all" data-banner-accept-all="{&quot;url&quot;:&quot;/privacy/consent/85f8c4de-0f91-4955-84b0-c86e79c82578/accept&quot;}">
+                            <span class="a-button a-button-base a-button-primary"><span class="a-button-inner"><input id="sp-cc-accept" name="action" aria-label="Continue Shopping" class="a-button-input" type="submit" value="Continue Shopping"/><span class="a-button-text" aria-hidden="true">
+                                Continue Shopping
+                            </span></span></span>
+                        </span>
+            
+            
+            
+            
+            
+        </div>
+    </div>
+</form>
